@@ -31,11 +31,7 @@
 
 The demos use sample data. You can also open them in [my portfolio](https://ammad-sajjad.vercel.app).
 
-### My own projects
-
-- **Sortlab**: watch sorting algorithms and tree traversals run step by step (React, TypeScript)
-- **Stream**: a social feed with live notifications, comments and search (React, Node.js, PostgreSQL, Socket.io)
-- **Desktop Pet Buddy**: a Chrome extension that puts a small pet on every page (JavaScript)
+Desktop Pet Buddy**: a Chrome extension that puts a small pet on every page (JavaScript)
 
 ### Tools I use
 
