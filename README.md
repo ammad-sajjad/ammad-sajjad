@@ -18,10 +18,6 @@
 - 🎓 Final-year Computer Science student at Air University, Islamabad
 - 🖥️ My portfolio is a [Windows XP desktop](https://ammad-sajjad.vercel.app) you can click around in
 
-### Achievements
-
-<img src="./achievements.svg" width="100%" alt="Achievements: Promoted (Intern to full-time in 3 months); Team of 35 (Uses a CRM I built); Payments live (Online Umrah bookings); 5 systems delivered (CRM, ERP and property); 790+ contributions (On GitHub in 2026); AI health app (Final-year project); IBM Full Stack (Certificate, 2025); Meta Back-End (Professional Certificate, 2025); Google AI (Professional Certificate, 2025)">
-
 ### What I've built at work
 
 | Project | What it does |
