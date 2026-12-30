@@ -20,13 +20,16 @@
 
 ### What I've built at work
 
-| Project | What it does |
-|---|---|
-| **Sales & Lead Operations CRM** | Ad leads, WhatsApp chat, attendance, targets and reports for a team of 35. [Try the demo](https://cedarline-sales-demo.vercel.app) |
-| **Travel booking website** | Added online payments for Umrah bookings, plus booking flows and an admin panel. [ostravel.pk](https://www.ostravel.pk) |
-| **Trading ERP** | Replaced spreadsheets with connected procurement, sales and multi-currency costing |
+| Project | What it does | Try it |
+|---|---|---|
+| **Sales & Lead Operations CRM** | Ad leads, WhatsApp chat, attendance, targets and reports for a team of 35 | [Live demo](https://cedarline-sales-demo.vercel.app) |
+| **Marketing Agency CRM** | Meta and Google Ads leads, invoices, payment plans and expenses for a team of 15 | [Live demo](https://ammad-sajjad.vercel.app/demos/marketing) |
+| **DataDash travel portal** | Attendance, payroll and staff management for a visa, ticket, hotel and Umrah portal | [Live demo](https://ammad-sajjad.vercel.app/demos/datadash) |
+| **Property Management CRM** | Property purchases, sales, cost sheets, bank balances and profit reports | [Live demo](https://ammad-sajjad.vercel.app/demos/property) |
+| **Trading ERP** | Replaced spreadsheets with connected procurement, sales and multi-currency costing | [Live demo](https://ammad-sajjad.vercel.app/demos/trading) |
+| **Travel booking website** | Online payments for Umrah bookings, plus booking flows and an admin panel | [ostravel.pk](https://www.ostravel.pk) |
 
-There are more projects and live demos in [my portfolio](https://ammad-sajjad.vercel.app).
+The demos use sample data. You can also open them in [my portfolio](https://ammad-sajjad.vercel.app).
 
 ### My own projects
 
