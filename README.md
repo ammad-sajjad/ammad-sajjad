@@ -30,9 +30,9 @@ There are more projects and live demos in [my portfolio](https://ammad-sajjad.ve
 
 ### My own projects
 
-- **[Sortlab](https://github.com/ammad-sajjad/Algorithms-Visualizer)**: watch sorting algorithms and tree traversals run step by step (React, TypeScript)
-- **[Stream](https://github.com/ammad-sajjad/stream)**: a social feed with live notifications, comments and search (React, Node.js, PostgreSQL, Socket.io)
-- **[Desktop Pet Buddy](https://github.com/ammad-sajjad/Chrome-Buddy)**: a Chrome extension that puts a small pet on every page (JavaScript)
+- **Sortlab**: watch sorting algorithms and tree traversals run step by step (React, TypeScript)
+- **Stream**: a social feed with live notifications, comments and search (React, Node.js, PostgreSQL, Socket.io)
+- **Desktop Pet Buddy**: a Chrome extension that puts a small pet on every page (JavaScript)
 
 ### Tools I use
 
