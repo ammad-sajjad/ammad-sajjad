@@ -31,7 +31,6 @@
 
 The demos use sample data. You can also open them in [my portfolio](https://ammad-sajjad.vercel.app).
 
-Desktop Pet Buddy**: a Chrome extension that puts a small pet on every page (JavaScript)
 
 ### Tools I use
 
