@@ -26,7 +26,7 @@
 | **Travel booking website** | Added online payments for Umrah bookings, plus booking flows and an admin panel. [ostravel.pk](https://www.ostravel.pk) |
 | **Trading ERP** | Replaced spreadsheets with connected procurement, sales and multi-currency costing |
 
-Most of this code is private, so the demos are the best way to see it.
+There are more projects and live demos in [my portfolio](https://ammad-sajjad.vercel.app).
 
 ### My own projects
 
